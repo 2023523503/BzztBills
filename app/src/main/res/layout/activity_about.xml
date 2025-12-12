@@ -100,7 +100,7 @@
                 android:layout_height="wrap_content" />
 
             <TextView
-                android:text="© 2024 Bzzt Bills"
+                android:text="© 2025 Bzzt Bills"
                 android:textSize="15sp"
                 android:textColor="#777777"
                 android:gravity="center"
